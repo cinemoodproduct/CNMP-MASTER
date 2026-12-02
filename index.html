@@ -610,7 +610,7 @@ const T0 = performance.now();
          ปล่อยเป็น '' = โหมด PIN: แต่ละเครื่องใส่ PIN (= API_KEY) ครั้งแรกครั้งเดียว
          ข้อมูลลูกค้าจะไม่เปิดให้คนที่แค่รู้ลิงก์ GitHub
    ====================================================================== */
-const CONFIG = { url: 'https://script.google.com/macros/s/AKfycbxRchXtvT8q-3i73Id9SlUbE0EhkoLVRVjrWYEjZcHc7dEC7373TptavlGlq4FBeTN8/exec', key: '2848' };
+const CONFIG = { url: 'https://script.google.com/macros/s/AKfycbxRchXtvT8q-3i73Id9SlUbE0EhkoLVRVjrWYEjZcHc7dEC7373TptavlGlq4FBeTN8/exec', key: 'API_KEY' };
 const BUILT_IN = !!CONFIG.url, NEED_PIN = BUILT_IN && !CONFIG.key;
 /* ============ utils ============ */
 const $ = (s, r = document) => r.querySelector(s);
